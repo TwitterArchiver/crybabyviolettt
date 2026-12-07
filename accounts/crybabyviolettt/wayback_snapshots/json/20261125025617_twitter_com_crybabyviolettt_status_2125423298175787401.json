@@ -1,0 +1,204 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2088564416350748672",
+    "conversation_id": "2125293677413298535",
+    "created_at": "2026-11-25T02:56:17.000Z",
+    "display_text_range": [
+      10,
+      13
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-25T03:56:17.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125423298175787401"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "2123650378139103232",
+          "start": 0,
+          "username": "iuuAme07"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125423298175787401",
+    "in_reply_to_user_id": "2123650378139103232",
+    "lang": "und",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125293677413298535",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@iuuAme07 uu🥺"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2088564416350748672",
+        "conversation_id": "2125293677413298535",
+        "created_at": "2026-11-25T02:56:17.000Z",
+        "display_text_range": [
+          10,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T03:56:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125423298175787401"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2123650378139103232",
+              "start": 0,
+              "username": "iuuAme07"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125423298175787401",
+        "in_reply_to_user_id": "2123650378139103232",
+        "lang": "und",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125293677413298535",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@iuuAme07 uu🥺"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2123650378139103232",
+        "conversation_id": "2125293677413298535",
+        "created_at": "2026-11-24T18:21:13.000Z",
+        "display_text_range": [
+          0,
+          110
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T19:21:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125293677413298535"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2125293677413298535",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 113,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "15岁前过的是地狱一样被虐待的生活，15岁确诊精神疾病后又对我那么好，我对你们恨不起来也爱不起来，太煎熬了，太绝望了，质问他们为什么小时候要那样对我，只能换来一句轻飘飘的对不起，那些都过去了，请我忘掉吧，我不懂，我好痛苦"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-08-15T09:54:54.000Z",
+        "description": "who's doper than this bitch？who's freer than me？",
+        "id": "2088564416350748672",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125423298175787401",
+        "name": "亲爱的我饱含杀意",
+        "pinned_tweet_id": "2089288984325398834",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2088564416350748672/1786787930",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2124940157048836096/Z6V7SYC0_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 157,
+          "following_count": 238,
+          "like_count": 682,
+          "listed_count": 1,
+          "media_count": 2,
+          "tweet_count": 158
+        },
+        "url": "",
+        "username": "crybabyviolettt",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-20T05:33:34.000Z",
+        "description": "🚪52 \nBPD 精神分裂",
+        "id": "2123650378139103232",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125299780775760145",
+        "name": "iuu",
+        "pinned_tweet_id": "2124107230735990920",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2123650378139103232/1795166347",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123710001822986241/xgz1UqYM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 21,
+          "following_count": 14,
+          "like_count": 87,
+          "listed_count": 0,
+          "media_count": 2,
+          "tweet_count": 58
+        },
+        "url": "",
+        "username": "iuuAme07",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

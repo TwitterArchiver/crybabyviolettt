@@ -1,0 +1,301 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2088564416350748672",
+    "conversation_id": "2119118812641714198",
+    "created_at": "2026-11-07T19:49:33.000Z",
+    "display_text_range": [
+      9,
+      141
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-07T20:49:33.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119155315124125987"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "2070944092465631232",
+          "start": 0,
+          "username": "xlr5577"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119155315124125987",
+    "in_reply_to_user_id": "2070944092465631232",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119118812641714198",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@xlr5577 傻逼你的痛苦不及我万分之一，老子从小到大住在矿区贫民窟，从小学一年级到三年级被两个畜牲男的威胁强奸，爹酗酒窝里横家暴，妈赌博一天输几千，从我能记事的时候家里没一天是不欠赌债的哪怕现在，没一个人管我我7岁就会做饭，你不是要比痛苦吗？你怎么这么贱呢，你就是活该你知道吗"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4096,
+        "media_key": "3_2119118647960752129",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWifLsibUAEUbps.jpg",
+        "width": 3072
+      },
+      {
+        "height": 4096,
+        "media_key": "3_2119118677979410432",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWifNcXbsAAvC6C.jpg",
+        "width": 3072
+      },
+      {
+        "height": 3072,
+        "media_key": "3_2119118715786846208",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWifPpNbYAAxfW7.jpg",
+        "width": 4096
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2088564416350748672",
+        "conversation_id": "2119118812641714198",
+        "created_at": "2026-11-07T19:49:33.000Z",
+        "display_text_range": [
+          9,
+          141
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T20:49:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119155315124125987"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "2070944092465631232",
+              "start": 0,
+              "username": "xlr5577"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119155315124125987",
+        "in_reply_to_user_id": "2070944092465631232",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119118812641714198",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@xlr5577 傻逼你的痛苦不及我万分之一，老子从小到大住在矿区贫民窟，从小学一年级到三年级被两个畜牲男的威胁强奸，爹酗酒窝里横家暴，妈赌博一天输几千，从我能记事的时候家里没一天是不欠赌债的哪怕现在，没一个人管我我7岁就会做饭，你不是要比痛苦吗？你怎么这么贱呢，你就是活该你知道吗"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2119118647960752129",
+            "3_2119118677979410432",
+            "3_2119118715786846208"
+          ]
+        },
+        "author_id": "2070944092465631232",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2119118812641714198",
+        "created_at": "2026-11-07T17:24:30.000Z",
+        "display_text_range": [
+          0,
+          78
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T18:24:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119118812641714198"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 74,
+              "start": 69,
+              "tag": "原生家庭"
+            },
+            {
+              "end": 78,
+              "start": 75,
+              "tag": "抑郁"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/XNO01WPUFQ",
+              "end": 102,
+              "expanded_url": "https://x.com/xlr5577/status/2119118812641714198/photo/1",
+              "media_key": "3_2119118647960752129",
+              "start": 79,
+              "url": "https://t.co/XNO01WPUFQ"
+            },
+            {
+              "display_url": "pic.x.com/XNO01WPUFQ",
+              "end": 102,
+              "expanded_url": "https://x.com/xlr5577/status/2119118812641714198/photo/1",
+              "media_key": "3_2119118677979410432",
+              "start": 79,
+              "url": "https://t.co/XNO01WPUFQ"
+            },
+            {
+              "display_url": "pic.x.com/XNO01WPUFQ",
+              "end": 102,
+              "expanded_url": "https://x.com/xlr5577/status/2119118812641714198/photo/1",
+              "media_key": "3_2119118715786846208",
+              "start": 79,
+              "url": "https://t.co/XNO01WPUFQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119118812641714198",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2119118647960752129"
+          },
+          {
+            "media_key": "3_2119118677979410432"
+          },
+          {
+            "media_key": "3_2119118715786846208"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 828,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 14,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "你们这些觉得自己原生家庭条件差的，磕药的，自残的，认为自己从小到大吃尽苦的可以看看我小时候家里环境😅准确来说这是我10到16岁生活的地方 #原生家庭 #抑郁 https://t.co/XNO01WPUFQ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-08-15T09:54:54.000Z",
+        "description": "who's doper than this bitch？who's freer than me？",
+        "id": "2088564416350748672",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2119155315124125987",
+        "name": "亲爱的我饱含杀意",
+        "pinned_tweet_id": "2089288984325398834",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2088564416350748672/1786787930",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2088565416641855488/wECTnlcY_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 131,
+          "following_count": 199,
+          "like_count": 593,
+          "listed_count": 0,
+          "media_count": 2,
+          "tweet_count": 106
+        },
+        "url": "",
+        "username": "crybabyviolettt",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-27T18:57:09.000Z",
+        "description": "我只是来这看看片顺便看点乐\n05/intp/巨蟹",
+        "id": "2070944092465631232",
+        "is_identity_verified": false,
+        "location": "18层地狱",
+        "most_recent_tweet_id": "2119132083654369413",
+        "name": "成为平静的人",
+        "pinned_tweet_id": "2107230919170154572",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2070944092465631232/1782670831",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2104877258171465728/9rC4SY0Q_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 32,
+          "following_count": 36,
+          "like_count": 1709,
+          "listed_count": 0,
+          "media_count": 28,
+          "tweet_count": 518
+        },
+        "url": "",
+        "username": "xlr5577",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

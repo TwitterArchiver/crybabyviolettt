@@ -1,0 +1,109 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2088564416350748672",
+    "conversation_id": "2124260889662771266",
+    "created_at": "2026-11-21T21:57:17.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-21T22:57:17.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2124260889662771266"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2124260889662771266",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "我在鼓励自己打扮化妆自己出门找一份会所给别人打飞机挣钱养活自己买漂亮蕾服奢侈品的工作。我需要把体毛全部刮干净发膜厚敷卷发烫发染发衣物用柔顺剂腌入味身体乳厚敷三天期间绝食到脱水消全身水肿直到我看起来真的像一个可爱的女孩子，是那种可以轻松完成性交易的漂亮女孩子 。对，这应该是我想要的"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2088564416350748672",
+        "conversation_id": "2124260889662771266",
+        "created_at": "2026-11-21T21:57:17.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T22:57:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124260889662771266"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2124260889662771266",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我在鼓励自己打扮化妆自己出门找一份会所给别人打飞机挣钱养活自己买漂亮蕾服奢侈品的工作。我需要把体毛全部刮干净发膜厚敷卷发烫发染发衣物用柔顺剂腌入味身体乳厚敷三天期间绝食到脱水消全身水肿直到我看起来真的像一个可爱的女孩子，是那种可以轻松完成性交易的漂亮女孩子 。对，这应该是我想要的"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-08-15T09:54:54.000Z",
+        "description": "who's doper than this bitch？who's freer than me？",
+        "id": "2088564416350748672",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124260889662771266",
+        "name": "亲爱的我饱含杀意",
+        "pinned_tweet_id": "2089288984325398834",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2088564416350748672/1786787930",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2088565416641855488/wECTnlcY_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 151,
+          "following_count": 235,
+          "like_count": 660,
+          "listed_count": 1,
+          "media_count": 2,
+          "tweet_count": 149
+        },
+        "url": "",
+        "username": "crybabyviolettt",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

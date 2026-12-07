@@ -1,0 +1,317 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2106734829849264128"
+      ],
+      "media_source_tweet_id": [
+        "2106734959675523079"
+      ]
+    },
+    "author_id": "2088564416350748672",
+    "conversation_id": "2107407122476712407",
+    "created_at": "2026-10-06T09:46:26.000Z",
+    "display_text_range": [
+      0,
+      71
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-06T10:46:26.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107407122476712407"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1853464622160031745",
+          "start": 3,
+          "username": "Verbey172897"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/WLWbK9I5Bx",
+          "end": 71,
+          "expanded_url": "https://x.com/Verbey172897/status/2106734959675523079/video/1",
+          "media_key": "13_2106734829849264128",
+          "start": 48,
+          "url": "https://t.co/WLWbK9I5Bx"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107407122476712407",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "13_2106734829849264128"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 25
+    },
+    "referenced_tweets": [
+      {
+        "id": "2106734959675523079",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "other",
+    "text": "RT @Verbey172897: 这一幕太催泪了😭 悉尼天国乐团声援4.6亿人三退，直击人心 https://t.co/WLWbK9I5Bx"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 140056,
+        "height": 1080,
+        "media_key": "13_2106734829849264128",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2106734829849264128/img/kpJqDhc_ld42nDZv.jpg",
+        "public_metrics": {
+          "view_count": 154630
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2106734829849264128/vid/avc1/960x720/s5NEoh4Xpds-m4wd.mp4"
+          },
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2106734829849264128/vid/avc1/360x270/QOECpCHCUZpzHkTt.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2106734829849264128/vid/avc1/480x360/aRLD_yUwVxvRsNok.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2106734829849264128/vid/avc1/1440x1080/JtdnrhAI6iLiJP4m.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2106734829849264128/pl/uAcywR0hqw06Cp0w.m3u8?v=cfc"
+          }
+        ],
+        "width": 1440
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2106734829849264128"
+          ],
+          "media_source_tweet_id": [
+            "2106734959675523079"
+          ]
+        },
+        "author_id": "2088564416350748672",
+        "conversation_id": "2107407122476712407",
+        "created_at": "2026-10-06T09:46:26.000Z",
+        "display_text_range": [
+          0,
+          71
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T10:46:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107407122476712407"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1853464622160031745",
+              "start": 3,
+              "username": "Verbey172897"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/WLWbK9I5Bx",
+              "end": 71,
+              "expanded_url": "https://x.com/Verbey172897/status/2106734959675523079/video/1",
+              "media_key": "13_2106734829849264128",
+              "start": 48,
+              "url": "https://t.co/WLWbK9I5Bx"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107407122476712407",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2106734829849264128"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 25
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106734959675523079",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "other",
+        "text": "RT @Verbey172897: 这一幕太催泪了😭 悉尼天国乐团声援4.6亿人三退，直击人心 https://t.co/WLWbK9I5Bx"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2106734829849264128"
+          ]
+        },
+        "author_id": "1853464622160031745",
+        "conversation_id": "2106734959675523079",
+        "created_at": "2026-10-04T13:15:30.000Z",
+        "display_text_range": [
+          0,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-04T14:15:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2106734959675523079"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/WLWbK9I5Bx",
+              "end": 53,
+              "expanded_url": "https://x.com/Verbey172897/status/2106734959675523079/video/1",
+              "media_key": "13_2106734829849264128",
+              "start": 30,
+              "url": "https://t.co/WLWbK9I5Bx"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106734959675523079",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2106734829849264128"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 12,
+          "impression_count": 251474,
+          "like_count": 193,
+          "quote_count": 18,
+          "reply_count": 123,
+          "retweet_count": 25
+        },
+        "reply_settings": "other",
+        "text": "这一幕太催泪了😭 悉尼天国乐团声援4.6亿人三退，直击人心 https://t.co/WLWbK9I5Bx"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-08-15T09:54:54.000Z",
+        "description": "我是小蛇2.0，推文是日记本，前世被奸人所害，寻回互关ing……",
+        "id": "2088564416350748672",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2107407122476712407",
+        "name": "亲爱的我饱含杀意",
+        "pinned_tweet_id": "2089288984325398834",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2088564416350748672/1786787930",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2088565416641855488/wECTnlcY_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 124,
+          "following_count": 192,
+          "like_count": 498,
+          "listed_count": 0,
+          "media_count": 1,
+          "tweet_count": 80
+        },
+        "url": "",
+        "username": "crybabyviolettt",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-11-04T15:49:47.000Z",
+        "description": "https://t.co/Rw8QVPsywT\n用清晰真实的声音，聊时事、谈传统文化、分享生活里的温馨善良。\n与您一起守护美好。",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ganjingworld.com",
+                "end": 23,
+                "expanded_url": "https://www.ganjingworld.com/",
+                "start": 0,
+                "url": "https://t.co/Rw8QVPsywT"
+              }
+            ]
+          }
+        },
+        "id": "1853464622160031745",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2107335284291498353",
+        "name": "Verbey",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1853464622160031745/1733632031",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1865606077657882624/BXZ4uksP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1412,
+          "following_count": 2079,
+          "like_count": 7130,
+          "listed_count": 5,
+          "media_count": 2020,
+          "tweet_count": 4111
+        },
+        "url": "",
+        "username": "Verbey172897",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

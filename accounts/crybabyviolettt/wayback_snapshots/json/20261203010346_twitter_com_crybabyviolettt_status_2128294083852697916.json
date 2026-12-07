@@ -1,0 +1,219 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2088564416350748672",
+    "conversation_id": "2128070570579534234",
+    "created_at": "2026-12-03T01:03:46.000Z",
+    "display_text_range": [
+      13,
+      48
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-03T02:03:46.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128294083852697916"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1641021166294044672",
+          "start": 0,
+          "username": "oluvbi99174"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128294083852697916",
+    "in_reply_to_user_id": "1641021166294044672",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128073222143049878",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@oluvbi99174 我都不知道这个是啥洋抖一个男的跟我说可以搭配pr吃但我不知道咋买😭😭😭"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2088564416350748672",
+        "conversation_id": "2128070570579534234",
+        "created_at": "2026-12-03T01:03:46.000Z",
+        "display_text_range": [
+          13,
+          48
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T02:03:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128294083852697916"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1641021166294044672",
+              "start": 0,
+              "username": "oluvbi99174"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128294083852697916",
+        "in_reply_to_user_id": "1641021166294044672",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128073222143049878",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@oluvbi99174 我都不知道这个是啥洋抖一个男的跟我说可以搭配pr吃但我不知道咋买😭😭😭"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1641021166294044672",
+        "conversation_id": "2128070570579534234",
+        "created_at": "2026-12-02T10:26:08.000Z",
+        "display_text_range": [
+          17,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T11:26:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128073222143049878"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2088564416350748672",
+              "start": 0,
+              "username": "crybabyviolettt"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128073222143049878",
+        "in_reply_to_user_id": "2088564416350748672",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 31,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128070570579534234",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@crybabyviolettt 我之前🍑买的"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-08-15T09:54:54.000Z",
+        "description": "who's doper than this bitch？who's freer than me？",
+        "id": "2088564416350748672",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2128294083852697916",
+        "name": "亲爱的我饱含杀意",
+        "pinned_tweet_id": "2089288984325398834",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2088564416350748672/1786787930",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2124940157048836096/Z6V7SYC0_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 163,
+          "following_count": 245,
+          "like_count": 706,
+          "listed_count": 1,
+          "media_count": 3,
+          "tweet_count": 176
+        },
+        "url": "",
+        "username": "crybabyviolettt",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-03-29T10:15:25.000Z",
+        "description": "一天二十四小时都在睡觉就好了\n睡眠重度成瘾",
+        "id": "1641021166294044672",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2128171261461430633",
+        "name": "crybaby",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2056531360756772864/M5falNAy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 151,
+          "following_count": 516,
+          "like_count": 2920,
+          "listed_count": 0,
+          "media_count": 5,
+          "tweet_count": 398
+        },
+        "url": "",
+        "username": "oluvbi99174",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

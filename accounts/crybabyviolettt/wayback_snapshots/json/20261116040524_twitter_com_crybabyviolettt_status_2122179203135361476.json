@@ -1,0 +1,304 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2088564416350748672",
+    "conversation_id": "2121618282276860197",
+    "created_at": "2026-11-16T04:05:24.000Z",
+    "display_text_range": [
+      11,
+      15
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-16T05:05:24.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122179203135361476"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1310414007354957824",
+          "start": 0,
+          "username": "gotcIouds"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122179203135361476",
+    "in_reply_to_user_id": "1310414007354957824",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121618282276860197",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@gotcIouds TRUE"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2088564416350748672",
+        "conversation_id": "2121618282276860197",
+        "created_at": "2026-11-16T04:05:24.000Z",
+        "display_text_range": [
+          11,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T05:05:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122179203135361476"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1310414007354957824",
+              "start": 0,
+              "username": "gotcIouds"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122179203135361476",
+        "in_reply_to_user_id": "1310414007354957824",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121618282276860197",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@gotcIouds TRUE"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1310414007354957824",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "description": "Lana Del Rey",
+              "id": "807296959065137152",
+              "name": "Lana Del Rey"
+            }
+          },
+          {
+            "domain": {
+              "description": "A musician in the world, like Adele or Bob Dylan",
+              "id": "54",
+              "name": "Musician"
+            },
+            "entity": {
+              "description": "Lana Del Rey",
+              "id": "807296959065137152",
+              "name": "Lana Del Rey"
+            }
+          },
+          {
+            "domain": {
+              "description": "A category for a musical style, like Pop, Rock, or Rap",
+              "id": "55",
+              "name": "Music Genre"
+            },
+            "entity": {
+              "description": "Pop",
+              "id": "810938279801470977",
+              "name": "Pop"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Lana Del Rey",
+              "id": "807296959065137152",
+              "name": "Lana Del Rey"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Pop",
+              "id": "810938279801470977",
+              "name": "Pop"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Music and radio",
+              "id": "847524658970636288",
+              "name": "Music"
+            }
+          }
+        ],
+        "conversation_id": "2121618282276860197",
+        "created_at": "2026-11-14T14:56:30.000Z",
+        "display_text_range": [
+          0,
+          119
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T15:56:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121618282276860197"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2121618282276860197",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 28,
+          "impression_count": 11894,
+          "like_count": 1048,
+          "quote_count": 4,
+          "reply_count": 14,
+          "retweet_count": 125
+        },
+        "reply_settings": "everyone",
+        "text": "lana del rey is the most talented artist to debut in recent years and no one else has come close to her in any category"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-08-15T09:54:54.000Z",
+        "description": "who's doper than this bitch？who's freer than me？",
+        "id": "2088564416350748672",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122179203135361476",
+        "name": "亲爱的我饱含杀意",
+        "pinned_tweet_id": "2089288984325398834",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2088564416350748672/1786787930",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2088565416641855488/wECTnlcY_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 147,
+          "following_count": 224,
+          "like_count": 616,
+          "listed_count": 1,
+          "media_count": 2,
+          "tweet_count": 124
+        },
+        "url": "",
+        "username": "crybabyviolettt",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-09-28T03:00:27.000Z",
+        "description": "ti amo blumarine",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "instagram.com/forvases",
+                "end": 23,
+                "expanded_url": "http://www.instagram.com/forvases",
+                "start": 0,
+                "url": "https://t.co/CMRbDVyUuB"
+              }
+            ]
+          }
+        },
+        "id": "1310414007354957824",
+        "is_identity_verified": false,
+        "location": "ss04",
+        "most_recent_tweet_id": "2122146583924134390",
+        "name": "gazpar",
+        "pinned_tweet_id": "2076315188303671585",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1310414007354957824/1721620415",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2068790468419141632/51r15M4G_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2435,
+          "following_count": 846,
+          "like_count": 89293,
+          "listed_count": 9,
+          "media_count": 12035,
+          "tweet_count": 47942
+        },
+        "url": "https://t.co/CMRbDVyUuB",
+        "username": "gotcIouds",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

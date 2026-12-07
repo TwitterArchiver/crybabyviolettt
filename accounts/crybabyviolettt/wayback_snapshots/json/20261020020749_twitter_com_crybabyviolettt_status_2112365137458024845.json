@@ -1,0 +1,203 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2088564416350748672",
+    "conversation_id": "2112204150687813968",
+    "created_at": "2026-10-20T02:07:49.000Z",
+    "display_text_range": [
+      14,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-20T03:07:49.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112365137458024845"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2076763408259555328",
+          "start": 0,
+          "username": "its_tailight"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112365137458024845",
+    "in_reply_to_user_id": "2076763408259555328",
+    "lang": "nl",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112204150687813968",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@its_tailight bestie"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2088564416350748672",
+        "conversation_id": "2112204150687813968",
+        "created_at": "2026-10-20T02:07:49.000Z",
+        "display_text_range": [
+          14,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T03:07:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112365137458024845"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2076763408259555328",
+              "start": 0,
+              "username": "its_tailight"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112365137458024845",
+        "in_reply_to_user_id": "2076763408259555328",
+        "lang": "nl",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112204150687813968",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@its_tailight bestie"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2076763408259555328",
+        "conversation_id": "2112204150687813968",
+        "created_at": "2026-10-19T15:28:07.000Z",
+        "display_text_range": [
+          0,
+          280
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T16:28:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112204150687813968"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2112204150687813968",
+        "lang": "ru",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 57,
+          "impression_count": 14995,
+          "like_count": 930,
+          "quote_count": 12,
+          "reply_count": 239,
+          "retweet_count": 51
+        },
+        "reply_settings": "everyone",
+        "text": "Люди с депрессией, биполярным расстройством, шизофренией, ОКР, ПТСР, пограничным расстройством личности, нарциссическим расстройством личности, диссоциативным расстройством идентичности, нервной анорексией, нервной булимией, алкогольной зависимостью и СДВГ - я хочу с вами дружить"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-08-15T09:54:54.000Z",
+        "description": "who's doper than this bitch？who's freer than me？",
+        "id": "2088564416350748672",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2112365137458024845",
+        "name": "亲爱的我饱含杀意",
+        "pinned_tweet_id": "2089288984325398834",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2088564416350748672/1786787930",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2088565416641855488/wECTnlcY_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 126,
+          "following_count": 196,
+          "like_count": 545,
+          "listed_count": 0,
+          "media_count": 2,
+          "tweet_count": 100
+        },
+        "url": "",
+        "username": "crybabyviolettt",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-13T20:21:31.000Z",
+        "description": "Люблю музыку, особенно рок, юмор, аниме и адекватов. I like English language, love Japan. Люблю Родину, а не государство. Не против обсуждать политику. 12.11 др",
+        "id": "2076763408259555328",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2112304404678496676",
+        "name": "TaiLight",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2076763408259555328/1791397974",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103601613931692033/XfqW2Mqv_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 295,
+          "following_count": 220,
+          "like_count": 3099,
+          "listed_count": 1,
+          "media_count": 112,
+          "tweet_count": 914
+        },
+        "url": "",
+        "username": "its_tailight",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

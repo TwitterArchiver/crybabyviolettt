@@ -1,0 +1,275 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2088564416350748672",
+    "conversation_id": "2127971104438485337",
+    "created_at": "2026-12-02T09:59:53.000Z",
+    "display_text_range": [
+      13,
+      48
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-02T10:59:53.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128066616772424163"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2038908462810509312",
+          "start": 0,
+          "username": "LoveElysiaw"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128066616772424163",
+    "in_reply_to_user_id": "2038908462810509312",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127971104438485337",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@LoveElysiaw tell me all the things you wanna do"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2127971087690731520",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYgSbgYbkAAaREC.jpg",
+        "width": 1006
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2127971087711715328",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYgSbgdbwAAgPGe.jpg",
+        "width": 1012
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2127971087686471680",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYgSbgXakAA2Oxr.jpg",
+        "width": 1004
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2088564416350748672",
+        "conversation_id": "2127971104438485337",
+        "created_at": "2026-12-02T09:59:53.000Z",
+        "display_text_range": [
+          13,
+          48
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T10:59:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128066616772424163"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2038908462810509312",
+              "start": 0,
+              "username": "LoveElysiaw"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128066616772424163",
+        "in_reply_to_user_id": "2038908462810509312",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127971104438485337",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@LoveElysiaw tell me all the things you wanna do"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127971087690731520",
+            "3_2127971087711715328",
+            "3_2127971087686471680"
+          ]
+        },
+        "author_id": "2038908462810509312",
+        "conversation_id": "2127971104438485337",
+        "created_at": "2026-12-02T03:40:21.000Z",
+        "display_text_range": [
+          0,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T04:40:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127971104438485337"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/iev1hN4P1F",
+              "end": 36,
+              "expanded_url": "https://x.com/LoveElysiaw/status/2127971104438485337/photo/1",
+              "media_key": "3_2127971087690731520",
+              "start": 13,
+              "url": "https://t.co/iev1hN4P1F"
+            },
+            {
+              "display_url": "pic.x.com/iev1hN4P1F",
+              "end": 36,
+              "expanded_url": "https://x.com/LoveElysiaw/status/2127971104438485337/photo/2",
+              "media_key": "3_2127971087711715328",
+              "start": 13,
+              "url": "https://t.co/iev1hN4P1F"
+            },
+            {
+              "display_url": "pic.x.com/iev1hN4P1F",
+              "end": 36,
+              "expanded_url": "https://x.com/LoveElysiaw/status/2127971104438485337/photo/3",
+              "media_key": "3_2127971087686471680",
+              "start": 13,
+              "url": "https://t.co/iev1hN4P1F"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127971104438485337",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2127971087690731520"
+          },
+          {
+            "media_key": "3_2127971087711715328"
+          },
+          {
+            "media_key": "3_2127971087686471680"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 650,
+          "like_count": 23,
+          "quote_count": 0,
+          "reply_count": 7,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "没什么爱好只是爱lana https://t.co/iev1hN4P1F"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-08-15T09:54:54.000Z",
+        "description": "who's doper than this bitch？who's freer than me？",
+        "id": "2088564416350748672",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2128066616772424163",
+        "name": "亲爱的我饱含杀意",
+        "pinned_tweet_id": "2089288984325398834",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2088564416350748672/1786787930",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2124940157048836096/Z6V7SYC0_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 161,
+          "following_count": 243,
+          "like_count": 702,
+          "listed_count": 1,
+          "media_count": 3,
+          "tweet_count": 170
+        },
+        "url": "",
+        "username": "crybabyviolettt",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-31T09:18:08.000Z",
+        "description": "Heaven is a place on earth with you\n成都男大0.5，记录一些日常（❓）\n我还是loveElysia 我一直都在",
+        "id": "2038908462810509312",
+        "is_identity_verified": false,
+        "location": "鸽子的狗窝",
+        "most_recent_tweet_id": "2128066114827813082",
+        "name": "鸽子",
+        "pinned_tweet_id": "2125794751421329421",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2038908462810509312/1774949180",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2038908793338368001/48sbKSSy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3268,
+          "following_count": 425,
+          "like_count": 10973,
+          "listed_count": 2,
+          "media_count": 186,
+          "tweet_count": 2756
+        },
+        "url": "",
+        "username": "LoveElysiaw",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

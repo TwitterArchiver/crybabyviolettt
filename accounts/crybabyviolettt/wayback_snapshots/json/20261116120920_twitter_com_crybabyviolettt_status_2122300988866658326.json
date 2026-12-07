@@ -1,0 +1,283 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2088564416350748672",
+    "conversation_id": "2121785901798076709",
+    "created_at": "2026-11-16T12:09:20.000Z",
+    "display_text_range": [
+      24,
+      30
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-16T13:09:20.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122300988866658326"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1972628107908808704",
+          "start": 0,
+          "username": "fengbujuelll"
+        },
+        {
+          "end": 23,
+          "id": "2108085039888236544",
+          "start": 14,
+          "username": "kikirru_"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122300988866658326",
+    "in_reply_to_user_id": "1972628107908808704",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121938244808093994",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@fengbujuelll @kikirru_ 其实我很赞成"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2088564416350748672",
+        "conversation_id": "2121785901798076709",
+        "created_at": "2026-11-16T12:09:20.000Z",
+        "display_text_range": [
+          24,
+          30
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T13:09:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122300988866658326"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1972628107908808704",
+              "start": 0,
+              "username": "fengbujuelll"
+            },
+            {
+              "end": 23,
+              "id": "2108085039888236544",
+              "start": 14,
+              "username": "kikirru_"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122300988866658326",
+        "in_reply_to_user_id": "1972628107908808704",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121938244808093994",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@fengbujuelll @kikirru_ 其实我很赞成"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1972628107908808704",
+        "conversation_id": "2121785901798076709",
+        "created_at": "2026-11-15T12:07:55.000Z",
+        "display_text_range": [
+          10,
+          131
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T13:07:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121938244808093994"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2108085039888236544",
+              "start": 0,
+              "username": "kikirru_"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121938244808093994",
+        "in_reply_to_user_id": "2108085039888236544",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 5,
+          "impression_count": 25609,
+          "like_count": 177,
+          "quote_count": 0,
+          "reply_count": 41,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121785901798076709",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@kikirru_ 中国卖逼的非常非常非常多 有些人可能不做娼妇 但是做的跟娼妇一模一样 她们找男朋友要钱 找炮友要钱 找老公要钱 在网上跟人搭讪也要钱 结婚也要钱 无非就是单次和长久的区别 中国女人对要钱这个行为高度绑定女性 只有女性才配要钱 而且是无条件要钱"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-08-15T09:54:54.000Z",
+        "description": "who's doper than this bitch？who's freer than me？",
+        "id": "2088564416350748672",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122300988866658326",
+        "name": "亲爱的我饱含杀意",
+        "pinned_tweet_id": "2089288984325398834",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2088564416350748672/1786787930",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2088565416641855488/wECTnlcY_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 148,
+          "following_count": 228,
+          "like_count": 630,
+          "listed_count": 1,
+          "media_count": 2,
+          "tweet_count": 133
+        },
+        "url": "",
+        "username": "crybabyviolettt",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-09-29T11:42:59.000Z",
+        "description": "",
+        "id": "1972628107908808704",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122291468136304864",
+        "name": "疯不觉",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103336460711546880/LaDu5KDC_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 15,
+          "following_count": 114,
+          "like_count": 400,
+          "listed_count": 0,
+          "media_count": 27,
+          "tweet_count": 349
+        },
+        "url": "",
+        "username": "fengbujuelll",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-08T06:53:58.000Z",
+        "description": "키룩키룩 키루ㅜㅜ\n프맞 @kobe103725\n🪼@sertranoir",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 24,
+                "start": 13,
+                "username": "kobe103725"
+              },
+              {
+                "end": 37,
+                "start": 26,
+                "username": "sertranoir"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "pushoong.com/ask/4348790684",
+                "end": 23,
+                "expanded_url": "https://pushoong.com/ask/4348790684",
+                "start": 0,
+                "url": "https://t.co/wjIyQ55ifm"
+              }
+            ]
+          }
+        },
+        "id": "2108085039888236544",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122232370875298060",
+        "name": "キル",
+        "pinned_tweet_id": "2120667924927275309",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2108085039888236544/1793201636",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116774959884419072/PO0oQwey_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 584,
+          "following_count": 303,
+          "like_count": 11990,
+          "listed_count": 1,
+          "media_count": 96,
+          "tweet_count": 648
+        },
+        "url": "https://t.co/wjIyQ55ifm",
+        "username": "kikirru_",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

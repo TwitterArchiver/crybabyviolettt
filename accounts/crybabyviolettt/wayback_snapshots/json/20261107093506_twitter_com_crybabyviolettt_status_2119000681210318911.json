@@ -1,0 +1,248 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2088564416350748672",
+    "conversation_id": "2089288984325398834",
+    "created_at": "2026-11-07T09:35:06.000Z",
+    "display_text_range": [
+      26,
+      30
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-07T10:35:06.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119000681210318911"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "2115383125823860736",
+          "start": 0,
+          "username": "Snd60rr"
+        },
+        {
+          "end": 25,
+          "id": "1289504272506392576",
+          "start": 9,
+          "username": "BabysnakeViolet"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119000681210318911",
+    "in_reply_to_user_id": "2115383125823860736",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116604389091635270",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Snd60rr @BabysnakeViolet 我太懒了"
+  },
+  "errors": [
+    {
+      "detail": "User has been suspended: [BabysnakeViolet].",
+      "parameter": "entities.mentions.username",
+      "resource_id": "BabysnakeViolet",
+      "resource_type": "user",
+      "title": "Forbidden",
+      "type": "https://api.x.com/2/problems/resource-not-found",
+      "value": "BabysnakeViolet"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2088564416350748672",
+        "conversation_id": "2089288984325398834",
+        "created_at": "2026-11-07T09:35:06.000Z",
+        "display_text_range": [
+          26,
+          30
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T10:35:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119000681210318911"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "2115383125823860736",
+              "start": 0,
+              "username": "Snd60rr"
+            },
+            {
+              "end": 25,
+              "id": "1289504272506392576",
+              "start": 9,
+              "username": "BabysnakeViolet"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119000681210318911",
+        "in_reply_to_user_id": "2115383125823860736",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116604389091635270",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Snd60rr @BabysnakeViolet 我太懒了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2115383125823860736",
+        "conversation_id": "2089288984325398834",
+        "created_at": "2026-10-31T18:53:05.000Z",
+        "display_text_range": [
+          34,
+          49
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T19:53:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116604389091635270"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2088564416350748672",
+              "start": 0,
+              "username": "crybabyviolettt"
+            },
+            {
+              "end": 33,
+              "id": "1289504272506392576",
+              "start": 17,
+              "username": "BabysnakeViolet"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116604389091635270",
+        "in_reply_to_user_id": "2088564416350748672",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 9,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2089288984325398834",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@crybabyviolettt @BabysnakeViolet 请问你什么时候能恢复你的账号？"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-08-15T09:54:54.000Z",
+        "description": "who's doper than this bitch？who's freer than me？",
+        "id": "2088564416350748672",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2119000681210318911",
+        "name": "亲爱的我饱含杀意",
+        "pinned_tweet_id": "2089288984325398834",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2088564416350748672/1786787930",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2088565416641855488/wECTnlcY_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 127,
+          "following_count": 197,
+          "like_count": 594,
+          "listed_count": 0,
+          "media_count": 2,
+          "tweet_count": 105
+        },
+        "url": "",
+        "username": "crybabyviolettt",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-28T10:00:28.000Z",
+        "description": "",
+        "id": "2115383125823860736",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2116604389091635270",
+        "name": "Snd",
+        "profile_banner_url": "",
+        "profile_image_url": "https://abs.twimg.com/sticky/default_profile_images/default_profile_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 0,
+          "following_count": 0,
+          "like_count": 0,
+          "listed_count": 0,
+          "media_count": 0,
+          "tweet_count": 2
+        },
+        "url": "",
+        "username": "Snd60rr",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,204 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2088564416350748672",
+    "conversation_id": "2125341894309724208",
+    "created_at": "2026-11-24T22:08:49.000Z",
+    "display_text_range": [
+      14,
+      44
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-24T23:08:49.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125350956426744140"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1805042080898551808",
+          "start": 0,
+          "username": "wang_yi72252"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125350956426744140",
+    "in_reply_to_user_id": "1805042080898551808",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125341894309724208",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@wang_yi72252 可怜的孩子，他的家人情况怎么样？有了解他在学校遭受的经历吗？"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2088564416350748672",
+        "conversation_id": "2125341894309724208",
+        "created_at": "2026-11-24T22:08:49.000Z",
+        "display_text_range": [
+          14,
+          44
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T23:08:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125350956426744140"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1805042080898551808",
+              "start": 0,
+              "username": "wang_yi72252"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125350956426744140",
+        "in_reply_to_user_id": "1805042080898551808",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125341894309724208",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@wang_yi72252 可怜的孩子，他的家人情况怎么样？有了解他在学校遭受的经历吗？"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1805042080898551808",
+        "conversation_id": "2125341894309724208",
+        "created_at": "2026-11-24T21:32:49.000Z",
+        "display_text_range": [
+          0,
+          139
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T22:32:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125341894309724208"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2125341894309724208",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 52,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我们班里有一个经常被霸凌的同学。班里什么活都让他做，搬水，拿手机箱，还有扫除的时候别人让他做的最多。昨天就被那些“混的人”围了一圈威胁，有人让他买烟，有人说要放学之后打他，平时在班级有人看他不顺眼就推他一下，或者骂他一句，他敢说点什么就是拳打脚踢，他跟老师告状也说不明白什么情况"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-08-15T09:54:54.000Z",
+        "description": "who's doper than this bitch？who's freer than me？",
+        "id": "2088564416350748672",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125350956426744140",
+        "name": "亲爱的我饱含杀意",
+        "pinned_tweet_id": "2089288984325398834",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2088564416350748672/1786787930",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2124940157048836096/Z6V7SYC0_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 155,
+          "following_count": 235,
+          "like_count": 667,
+          "listed_count": 1,
+          "media_count": 2,
+          "tweet_count": 151
+        },
+        "url": "",
+        "username": "crybabyviolettt",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-06-24T00:58:59.000Z",
+        "description": "有些人已经死了，但他还在剧烈变形",
+        "id": "1805042080898551808",
+        "is_identity_verified": false,
+        "location": "Mexico, PA",
+        "most_recent_tweet_id": "2125346911267803628",
+        "name": "spring风残躯",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2009551264959365121/l68aN1qV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 94,
+          "following_count": 181,
+          "like_count": 6640,
+          "listed_count": 0,
+          "media_count": 28,
+          "tweet_count": 281
+        },
+        "url": "",
+        "username": "wang_yi72252",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

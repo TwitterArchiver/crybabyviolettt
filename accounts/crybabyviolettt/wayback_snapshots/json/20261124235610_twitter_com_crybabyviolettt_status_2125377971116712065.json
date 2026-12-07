@@ -1,0 +1,220 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2088564416350748672",
+    "conversation_id": "2125341894309724208",
+    "created_at": "2026-11-24T23:56:10.000Z",
+    "display_text_range": [
+      14,
+      61
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-25T00:56:10.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125377971116712065"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1805042080898551808",
+          "start": 0,
+          "username": "wang_yi72252"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125377971116712065",
+    "in_reply_to_user_id": "1805042080898551808",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125374323313578259",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@wang_yi72252 天呐。。你有他的联系方式吗我很心疼他但我不是什么奇怪的骑士病我只想让他好受点请他喝杯奶茶什么的"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2088564416350748672",
+        "conversation_id": "2125341894309724208",
+        "created_at": "2026-11-24T23:56:10.000Z",
+        "display_text_range": [
+          14,
+          61
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T00:56:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125377971116712065"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1805042080898551808",
+              "start": 0,
+              "username": "wang_yi72252"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125377971116712065",
+        "in_reply_to_user_id": "1805042080898551808",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125374323313578259",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@wang_yi72252 天呐。。你有他的联系方式吗我很心疼他但我不是什么奇怪的骑士病我只想让他好受点请他喝杯奶茶什么的"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1805042080898551808",
+        "conversation_id": "2125341894309724208",
+        "created_at": "2026-11-24T23:41:40.000Z",
+        "display_text_range": [
+          17,
+          69
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T00:41:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125374323313578259"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2088564416350748672",
+              "start": 0,
+              "username": "crybabyviolettt"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125374323313578259",
+        "in_reply_to_user_id": "2088564416350748672",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 5,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125350956426744140",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@crybabyviolettt 他的家人应该对他不是非常的关心，之前在另一个学校就是被霸凌后他家里人给他退学的，现在他根本不敢跟家里人说"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-08-15T09:54:54.000Z",
+        "description": "who's doper than this bitch？who's freer than me？",
+        "id": "2088564416350748672",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125377971116712065",
+        "name": "亲爱的我饱含杀意",
+        "pinned_tweet_id": "2089288984325398834",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2088564416350748672/1786787930",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2124940157048836096/Z6V7SYC0_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 156,
+          "following_count": 235,
+          "like_count": 670,
+          "listed_count": 1,
+          "media_count": 2,
+          "tweet_count": 153
+        },
+        "url": "",
+        "username": "crybabyviolettt",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-06-24T00:58:59.000Z",
+        "description": "有些人已经死了，但他还在剧烈变形",
+        "id": "1805042080898551808",
+        "is_identity_verified": false,
+        "location": "Mexico, PA",
+        "most_recent_tweet_id": "2125374323313578259",
+        "name": "spring风残躯",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2009551264959365121/l68aN1qV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 94,
+          "following_count": 182,
+          "like_count": 6640,
+          "listed_count": 0,
+          "media_count": 28,
+          "tweet_count": 282
+        },
+        "url": "",
+        "username": "wang_yi72252",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

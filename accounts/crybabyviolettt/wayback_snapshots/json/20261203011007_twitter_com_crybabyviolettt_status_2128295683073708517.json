@@ -1,0 +1,109 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2088564416350748672",
+    "conversation_id": "2128295683073708517",
+    "created_at": "2026-12-03T01:10:07.000Z",
+    "display_text_range": [
+      0,
+      138
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-03T02:10:07.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2128295683073708517"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2128295683073708517",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "老公你别难过了，我会努力卖逼的，我会靠卖逼发家致富的，到时候你就还在出租屋里做家务，我深夜卖逼回来被摧残的没一块好肉我就躺在你怀里，把卖逼钱都给你，开心又期望的幻想未来一点一点变好，给你买你想要的新电脑，你想要的车，我什么都给你买呀老公，你就是我活在这个烂透世界里的唯一希望啊"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2088564416350748672",
+        "conversation_id": "2128295683073708517",
+        "created_at": "2026-12-03T01:10:07.000Z",
+        "display_text_range": [
+          0,
+          138
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T02:10:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128295683073708517"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2128295683073708517",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "老公你别难过了，我会努力卖逼的，我会靠卖逼发家致富的，到时候你就还在出租屋里做家务，我深夜卖逼回来被摧残的没一块好肉我就躺在你怀里，把卖逼钱都给你，开心又期望的幻想未来一点一点变好，给你买你想要的新电脑，你想要的车，我什么都给你买呀老公，你就是我活在这个烂透世界里的唯一希望啊"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-08-15T09:54:54.000Z",
+        "description": "who's doper than this bitch？who's freer than me？",
+        "id": "2088564416350748672",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2128295683073708517",
+        "name": "亲爱的我饱含杀意",
+        "pinned_tweet_id": "2089288984325398834",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2088564416350748672/1786787930",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2124940157048836096/Z6V7SYC0_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 163,
+          "following_count": 246,
+          "like_count": 707,
+          "listed_count": 1,
+          "media_count": 3,
+          "tweet_count": 177
+        },
+        "url": "",
+        "username": "crybabyviolettt",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
