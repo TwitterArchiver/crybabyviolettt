@@ -1,0 +1,233 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2088564416350748672",
+    "conversation_id": "2134355830749446646",
+    "created_at": "2026-12-19T18:55:02.000Z",
+    "display_text_range": [
+      10,
+      40
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-19T19:55:02.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2134361883826368854"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "2046176063362097152",
+          "start": 0,
+          "username": "yydw5228"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2134361883826368854",
+    "in_reply_to_user_id": "2046176063362097152",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2134355830749446646",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@yydw5228 我操我也是我刚刚知道我朋友三月份要自杀我难过的鼻涕都哭出来了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2088564416350748672",
+        "conversation_id": "2134355830749446646",
+        "created_at": "2026-12-19T18:55:02.000Z",
+        "display_text_range": [
+          10,
+          40
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-19T19:55:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2134361883826368854"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2046176063362097152",
+              "start": 0,
+              "username": "yydw5228"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2134361883826368854",
+        "in_reply_to_user_id": "2046176063362097152",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2134355830749446646",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@yydw5228 我操我也是我刚刚知道我朋友三月份要自杀我难过的鼻涕都哭出来了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2046176063362097152",
+        "conversation_id": "2134355830749446646",
+        "created_at": "2026-12-19T18:30:59.000Z",
+        "display_text_range": [
+          0,
+          91
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-19T19:30:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2134355830749446646"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/yydw5228/statu…",
+              "end": 115,
+              "expanded_url": "https://twitter.com/yydw5228/status/2134324010737602661",
+              "start": 92,
+              "url": "https://t.co/mzWaEL8skB"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2134355830749446646",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 18,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2134324010737602661",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我好痛苦啊 大家一定要避谶 我刚得知我另一个很要好的朋友准备自杀了 明明我才说过我不想要任何离别 我不要 我好难受 我没有办法劝她活下去了我知道她一直很痛苦 但我就是舍不得离别 不要 https://t.co/mzWaEL8skB"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-08-15T09:54:54.000Z",
+        "description": "who's doper than this bitch？who's freer than me？",
+        "id": "2088564416350748672",
+        "is_identity_verified": false,
+        "location": "🚪52/88",
+        "most_recent_tweet_id": "2134361883826368854",
+        "name": "亲爱的我饱含杀意",
+        "pinned_tweet_id": "2089288984325398834",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2088564416350748672/1786787930",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2132486949709770752/sMPxR4kD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 183,
+          "following_count": 294,
+          "like_count": 811,
+          "listed_count": 1,
+          "media_count": 3,
+          "tweet_count": 222
+        },
+        "url": "",
+        "username": "crybabyviolettt",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-20T10:37:10.000Z",
+        "description": "历经三生三世的悠 寻找前世互关\n找一个爱我的公狗老公\n爱我给我打钱\n防丢号@ydxzyxbl",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 46,
+                "start": 37,
+                "username": "ydxzyxbl"
+              }
+            ]
+          }
+        },
+        "id": "2046176063362097152",
+        "is_identity_verified": false,
+        "location": "悠的小宇宙",
+        "most_recent_tweet_id": "2134355830749446646",
+        "name": "可我只是一只悠",
+        "pinned_tweet_id": "2120776204185948481",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2046176063362097152/1794143061",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119415681833930752/B6Xp6wza_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5182,
+          "following_count": 65,
+          "like_count": 10341,
+          "listed_count": 8,
+          "media_count": 231,
+          "tweet_count": 676
+        },
+        "url": "",
+        "username": "yydw5228",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,286 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2088564416350748672",
+    "conversation_id": "2134142816259576275",
+    "created_at": "2026-12-19T10:02:51.000Z",
+    "display_text_range": [
+      10,
+      21
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-19T11:02:51.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2134227958281973908"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "2110782182025498624",
+          "start": 0,
+          "username": "Shuer3xv"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2134227958281973908",
+    "in_reply_to_user_id": "2110782182025498624",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2134142816259576275",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Shuer3xv 我怎么遇不上这好事🤤🤤"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1024,
+        "media_key": "3_2134142810211401728",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZ3_lCaawAAuUjv.jpg",
+        "width": 768
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2088564416350748672",
+        "conversation_id": "2134142816259576275",
+        "created_at": "2026-12-19T10:02:51.000Z",
+        "display_text_range": [
+          10,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-19T11:02:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2134227958281973908"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2110782182025498624",
+              "start": 0,
+              "username": "Shuer3xv"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2134227958281973908",
+        "in_reply_to_user_id": "2110782182025498624",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2134142816259576275",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Shuer3xv 我怎么遇不上这好事🤤🤤"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2134142810211401728"
+          ]
+        },
+        "author_id": "2110782182025498624",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "5G",
+              "id": "1085628093627195392",
+              "name": "5G"
+            }
+          },
+          {
+            "domain": {
+              "description": "for individual and types of technology, e.g., food technology, 3D printing",
+              "id": "165",
+              "name": "Technology"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          }
+        ],
+        "conversation_id": "2134142816259576275",
+        "created_at": "2026-12-19T04:24:32.000Z",
+        "display_text_range": [
+          0,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-19T05:24:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2134142816259576275"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/BoSnVkEghI",
+              "end": 51,
+              "expanded_url": "https://x.com/Shuer3xv/status/2134142816259576275/photo/1",
+              "media_key": "3_2134142810211401728",
+              "start": 28,
+              "url": "https://t.co/BoSnVkEghI"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2134142816259576275",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2134142810211401728"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2223,
+          "like_count": 50,
+          "quote_count": 0,
+          "reply_count": 14,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "孩子们我不行了。我买了10.5g原粉给我发了50g（（ https://t.co/BoSnVkEghI"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-08-15T09:54:54.000Z",
+        "description": "who's doper than this bitch？who's freer than me？",
+        "id": "2088564416350748672",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2134227958281973908",
+        "name": "亲爱的我饱含杀意",
+        "pinned_tweet_id": "2089288984325398834",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2088564416350748672/1786787930",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2132486949709770752/sMPxR4kD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 180,
+          "following_count": 279,
+          "like_count": 796,
+          "listed_count": 1,
+          "media_count": 3,
+          "tweet_count": 215
+        },
+        "url": "",
+        "username": "crybabyviolettt",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-15T17:19:06.000Z",
+        "description": "💊🍺🩸🚬｜可以叫我小鼠｜顺女｜我喜欢互动路评 介意请告诉我！｜药是正规医院开的 不回复任何渠道｜扩列请dm我",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/tongshila55",
+                "end": 23,
+                "expanded_url": "https://ngl.link/tongshila55",
+                "start": 0,
+                "url": "https://t.co/fHd7tWpHsO"
+              }
+            ]
+          }
+        },
+        "id": "2110782182025498624",
+        "is_identity_verified": false,
+        "location": "🚪150/550",
+        "most_recent_tweet_id": "2134226456809255403",
+        "name": "希望你对我的爱意如杀意般强烈",
+        "pinned_tweet_id": "2133743517130445183",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2110782182025498624/1797151878",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2133737235317133312/hH8PWxPe_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 605,
+          "following_count": 355,
+          "like_count": 7376,
+          "listed_count": 1,
+          "media_count": 85,
+          "tweet_count": 1508
+        },
+        "url": "https://t.co/fHd7tWpHsO",
+        "username": "Shuer3xv",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

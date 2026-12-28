@@ -1,0 +1,159 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2132510955573809152"
+      ]
+    },
+    "author_id": "2088564416350748672",
+    "conversation_id": "2132510968823636100",
+    "created_at": "2026-12-14T16:20:09.000Z",
+    "display_text_range": [
+      0,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-14T17:20:09.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2132510968823636100"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/6P1w5vibkm",
+          "end": 42,
+          "expanded_url": "https://x.com/crybabyviolettt/status/2132510968823636100/photo/1",
+          "media_key": "3_2132510955573809152",
+          "start": 19,
+          "url": "https://t.co/6P1w5vibkm"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132510968823636100",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2132510955573809152"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "这东西能不能直接加普瑞原粉里做辅料啊 https://t.co/6P1w5vibkm"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1264,
+        "media_key": "3_2132510955573809152",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZgzamKbEAA8WaF.jpg",
+        "width": 1260
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2132510955573809152"
+          ]
+        },
+        "author_id": "2088564416350748672",
+        "conversation_id": "2132510968823636100",
+        "created_at": "2026-12-14T16:20:09.000Z",
+        "display_text_range": [
+          0,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-14T17:20:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2132510968823636100"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/6P1w5vibkm",
+              "end": 42,
+              "expanded_url": "https://x.com/crybabyviolettt/status/2132510968823636100/photo/1",
+              "media_key": "3_2132510955573809152",
+              "start": 19,
+              "url": "https://t.co/6P1w5vibkm"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132510968823636100",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2132510955573809152"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "这东西能不能直接加普瑞原粉里做辅料啊 https://t.co/6P1w5vibkm"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-08-15T09:54:54.000Z",
+        "description": "who's doper than this bitch？who's freer than me？",
+        "id": "2088564416350748672",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2132510968823636100",
+        "name": "亲爱的我饱含杀意",
+        "pinned_tweet_id": "2132483340255322551",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2088564416350748672/1786787930",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2132486949709770752/sMPxR4kD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 169,
+          "following_count": 255,
+          "like_count": 758,
+          "listed_count": 1,
+          "media_count": 4,
+          "tweet_count": 203
+        },
+        "url": "",
+        "username": "crybabyviolettt",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

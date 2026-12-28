@@ -1,0 +1,227 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2088564416350748672",
+    "conversation_id": "2134274784875946484",
+    "created_at": "2026-12-19T19:03:52.000Z",
+    "display_text_range": [
+      15,
+      54
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-19T20:03:52.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2134364106774007878"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1800529213675741184",
+          "start": 0,
+          "username": "waichen187098"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2134364106774007878",
+    "in_reply_to_user_id": "1800529213675741184",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2134274784875946484",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@waichen187098 我发现pr原粉不加辅料吃下去就会粘在胃里感觉不到饿的可以减肥但是不知道伤不伤胃"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2088564416350748672",
+        "conversation_id": "2134274784875946484",
+        "created_at": "2026-12-19T19:03:52.000Z",
+        "display_text_range": [
+          15,
+          54
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-19T20:03:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2134364106774007878"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1800529213675741184",
+              "start": 0,
+              "username": "waichen187098"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2134364106774007878",
+        "in_reply_to_user_id": "1800529213675741184",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2134274784875946484",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@waichen187098 我发现pr原粉不加辅料吃下去就会粘在胃里感觉不到饿的可以减肥但是不知道伤不伤胃"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1800529213675741184",
+        "conversation_id": "2134274784875946484",
+        "created_at": "2026-12-19T13:08:56.000Z",
+        "display_text_range": [
+          0,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-19T14:08:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2134274784875946484"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2134274784875946484",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 303,
+          "like_count": 4,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "买不起替西替尔司美…我还是老老实实催吐吧"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-08-15T09:54:54.000Z",
+        "description": "who's doper than this bitch？who's freer than me？",
+        "id": "2088564416350748672",
+        "is_identity_verified": false,
+        "location": "🚪52/88",
+        "most_recent_tweet_id": "2134364106774007878",
+        "name": "亲爱的我饱含杀意",
+        "pinned_tweet_id": "2089288984325398834",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2088564416350748672/1786787930",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2132486949709770752/sMPxR4kD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 184,
+          "following_count": 295,
+          "like_count": 814,
+          "listed_count": 1,
+          "media_count": 3,
+          "tweet_count": 227
+        },
+        "url": "",
+        "username": "crybabyviolettt",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-06-11T14:03:28.000Z",
+        "description": "「诗人」前世@chenwai29719，07INFPaudhd/💊🩸/ftx非二元\n私信看到了都会回 没回就是o晕了 急事请打电话 消息没有通知",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 19,
+                "start": 6,
+                "username": "chenwai29719"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/chenwai310",
+                "end": 23,
+                "expanded_url": "https://t.me/chenwai310",
+                "start": 0,
+                "url": "https://t.co/b6UYfQUxVs"
+              }
+            ]
+          }
+        },
+        "id": "1800529213675741184",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2134349269465485615",
+        "name": "尘外（prym在售）",
+        "pinned_tweet_id": "2128240571345174862",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1800529213675741184/1773689714",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2033628124311916546/g9IIycrJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 541,
+          "following_count": 154,
+          "like_count": 177,
+          "listed_count": 0,
+          "media_count": 51,
+          "tweet_count": 320
+        },
+        "url": "https://t.co/b6UYfQUxVs",
+        "username": "waichen187098",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
